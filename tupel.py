@@ -1,5 +1,6 @@
 tu = (34, 'hello', 'hi', 0)
 print(tu)
+#packing
 tup = 34, 'hello', 'hi', 0
 print(tup)
 tuppp = ('aaa', )
@@ -16,3 +17,12 @@ print(tup * 3)
 print(9 in tup)
 #length
 print(len(tup))
+#un - packing a tuple
+ind0, ind1, ind2 = tup1
+print(ind0)
+print(ind1)
+print(ind2)
+
+
+
+
